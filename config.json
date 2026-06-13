@@ -1,0 +1,16 @@
+{
+  "camera_index": 0,
+  "fps": 6,
+  "detect_width": 320,
+  "min_face_ratio": 0.08,
+  "away_timeout_s": 20,
+  "clear_delay_s": 5,
+  "trigger_frames": 3,
+  "cooldown_s": 30,
+  "hotkey_dismiss": "ctrl+alt+u",
+  "hotkey_pause": "ctrl+alt+p",
+  "edge_path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+  "decoy_page": "decoy.html",
+  "model_path": "models/face_detection_yunet_2023mar.onnx",
+  "log_file": "guard.log"
+}

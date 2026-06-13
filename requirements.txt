@@ -1,0 +1,3 @@
+opencv-python>=4.8
+screeninfo>=0.8
+keyboard>=0.13

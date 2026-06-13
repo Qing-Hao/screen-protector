@@ -1,0 +1,15 @@
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Runtime state (recreated automatically in mock mode)
+mock_faces.txt
+
+# Editor / OS
+.vscode/
+Thumbs.db

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Operations Dashboard — Q2 Review</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; cursor: default; }
+  body { font-family: "Segoe UI", Arial, sans-serif; background: #f3f4f6; color: #1f2937; overflow: hidden; height: 100vh; }
+  header { background: #1e3a5f; color: #fff; padding: 14px 28px; display: flex; justify-content: space-between; align-items: center; }
+  header h1 { font-size: 17px; font-weight: 600; }
+  header span { font-size: 12px; opacity: .7; }
+  .container { padding: 24px 28px; }
+  .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 24px; }
+  .card { background: #fff; border: 1px solid #e5e7eb; border-radius: 8px; padding: 18px; }
+  .card .label { font-size: 12px; color: #6b7280; text-transform: uppercase; letter-spacing: .05em; }
+  .card .value { font-size: 26px; font-weight: 700; margin-top: 6px; }
+  .card .delta { font-size: 12px; margin-top: 4px; color: #059669; }
+  .card .delta.neg { color: #dc2626; }
+  .panel { background: #fff; border: 1px solid #e5e7eb; border-radius: 8px; padding: 18px; margin-bottom: 24px; }
+  .panel h2 { font-size: 14px; margin-bottom: 14px; color: #374151; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th { text-align: left; color: #6b7280; font-weight: 600; padding: 8px 10px; border-bottom: 2px solid #e5e7eb; }
+  td { padding: 9px 10px; border-bottom: 1px solid #f3f4f6; }
+  .status { display: inline-block; padding: 2px 9px; border-radius: 10px; font-size: 11px; font-weight: 600; }
+  .ok { background: #d1fae5; color: #065f46; }
+  .warn { background: #fef3c7; color: #92400e; }
+  .bars { display: flex; align-items: flex-end; gap: 10px; height: 120px; }
+  .bar { flex: 1; background: #3b82f6; border-radius: 3px 3px 0 0; opacity: .85; }
+  .footer { font-size: 11px; color: #9ca3af; text-align: center; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Operations Dashboard — Q2 Review</h1>
+  <span>Last sync: today 09:42 &nbsp;·&nbsp; Internal use only</span>
+</header>
+<div class="container">
+  <div class="cards">
+    <div class="card"><div class="label">Open Tickets</div><div class="value">128</div><div class="delta">▼ 12 vs last week</div></div>
+    <div class="card"><div class="label">SLA Compliance</div><div class="value">97.4%</div><div class="delta">▲ 0.8%</div></div>
+    <div class="card"><div class="label">Pending Reviews</div><div class="value">23</div><div class="delta neg">▲ 5</div></div>
+    <div class="card"><div class="label">Uptime (30d)</div><div class="value">99.96%</div><div class="delta">on target</div></div>
+  </div>
+  <div class="panel">
+    <h2>Weekly Throughput</h2>
+    <div class="bars">
+      <div class="bar" style="height:55%"></div><div class="bar" style="height:70%"></div>
+      <div class="bar" style="height:62%"></div><div class="bar" style="height:80%"></div>
+      <div class="bar" style="height:74%"></div><div class="bar" style="height:88%"></div>
+      <div class="bar" style="height:66%"></div><div class="bar" style="height:91%"></div>
+      <div class="bar" style="height:78%"></div><div class="bar" style="height:84%"></div>
+    </div>
+  </div>
+  <div class="panel">
+    <h2>Recent Activity</h2>
+    <table>
+      <tr><th>ID</th><th>Item</th><th>Owner</th><th>Status</th><th>Updated</th></tr>
+      <tr><td>OPS-2241</td><td>Monthly capacity report</td><td>K. Lim</td><td><span class="status ok">Done</span></td><td>09:31</td></tr>
+      <tr><td>OPS-2240</td><td>Vendor invoice reconciliation</td><td>A. Tan</td><td><span class="status warn">In review</span></td><td>09:18</td></tr>
+      <tr><td>OPS-2238</td><td>Access audit — Q2 batch 3</td><td>M. Wong</td><td><span class="status ok">Done</span></td><td>08:55</td></tr>
+      <tr><td>OPS-2236</td><td>Backup verification log</td><td>K. Lim</td><td><span class="status ok">Done</span></td><td>08:40</td></tr>
+      <tr><td>OPS-2233</td><td>Procurement checklist update</td><td>S. Raj</td><td><span class="status warn">In review</span></td><td>08:12</td></tr>
+    </table>
+  </div>
+  <div class="footer">© Internal Operations Portal · Confidential</div>
+</div>
+</body>
+</html>
